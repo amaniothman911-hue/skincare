@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/Dell/Desktop/skincare%20project/index.html#products-section -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloomé Skincare</title>
+
+  <link href="./Bloomé Skincare_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Bloomé Skincare_files/all.min.css">
+
+  <style>
+    :root {
+      --primary-color: #6b705c;
+      --secondary-color: #b08968;
+      --background-light: #f8f5f0;
+      --text-color: #333;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #fff;
+      color: var(--text-color);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      margin-left: 30px;
+    }
+
+
+    .main-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--background-light);
+      padding: 10px 15px;
+
+      border-bottom: 1px solid #e0ded9;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-logo-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .header-logo {
+      max-width: 120px;
+
+    }
+
+    .discover-link {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: var(--primary-color);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .discover-link:hover {
+      text-decoration: underline;
+    }
+
+
+    .search-bar {
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    .search-bar input {
+      width: 95%;
+      max-width: 520px;
+      height: 20px;
+      padding: 10px 15px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      font-size: 14px;
+      margin-right: 100px;
+    }
+
+    .actions-area {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .action-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .action-icon {
+      font-size: 20px;
+    }
+
+
+    .marketing-grid {
+      display: flex;
+      padding: 0;
+      margin: 0;
+    }
+
+    .marketing-grid img {
+      width: 33.333%;
+      height: 360px;
+
+      border-radius: 0;
+      margin: 0;
+      display: block;
+
+    }
+
+
+    .collection-intro {
+      display: flex;
+      align-items: flex-start;
+
+      padding-top: 0;
+      margin-top: 0;
+      background: #fff;
+      padding-right: 5px;
+      margin-right: 5px;
+    }
+
+    .collection-img-container {
+      flex: 1;
+      max-width: 50%;
+      height: 400px;
+      overflow: visible;
+      padding: 0;
+      margin: 0;
+    }
+
+    .collection-img {
+      width: 95%;
+      height: 420px;
+      padding: 0;
+      margin: 0;
+      border-radius: 0;
+
+    }
+
+    .brand-info {
+      flex: 1;
+      max-width: 50%;
+      padding: 0;
+      margin: 0;
+
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: var(--primary-color);
+      margin-bottom: 5px;
+      text-align: center;
+
+    }
+
+    .tagline-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: var(--primary-color);
+      margin: 0 0 10px 0;
+      text-align: center;
+
+    }
+
+    .crafted-text {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 20px;
+      line-height: 1.6;
+      text-align: center;
+
+    }
+
+    .brand-story {
+      font-size: 14px;
+      line-height: 1.6;
+      border-left: 3px solid var(--secondary-color);
+      padding-left: 15px;
+      color: #555;
+    }
+
+
+    .products {
+      padding: 30px 10px;
+      background: #fff;
+
+    }
+
+    .discoverpr {
+      text-align: left;
+      font-size: 17px;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .product-card img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    .price {
+      color: #6b705c;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .product-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .qty {
+      width: 50px;
+      padding: 5px;
+      text-align: center;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .cart-btn {
+      padding: 6px 12px;
+      background: #b08968;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .cart-btn:hover {
+      background: #6b705c;
+    }
+
+
+    .contact {
+      padding: 40px 20px;
+      background: var(--background-light);
+
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: var(--primary-color);
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      font-size: 16px;
+      margin: 5px 0;
+    }
+
+
+
+    footer {
+      text-align: center;
+      padding: 17px;
+      background: var(--primary-color);
+      color: #fff;
+
+
+    }
+
+    footer .socials a {
+      color: #fff;
+      margin: 0 7px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="header-logo-section">
+      <img src="./Bloomé Skincare_files/logo.jpg" alt="Bloomé Logo" class="header-logo">
+      <a href="file:///C:/Users/Dell/Desktop/skincare%20project/index.html#products-section" class="discover-link">
+        Discover Products ↓
+      </a>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for a product...">
+    </div>
+
+    <div class="actions-area">
+      <div class="action-item">
+        <div class="action-icon">🛒</div>
+        <p>Cart</p>
+      </div>
+      <div class="action-item">
+        <div class="action-icon">👤</div>
+        <p>Profile</p>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="marketing-grid">
+    <img src="./Bloomé Skincare_files/model1.jpg" alt="Model 1">
+    <img src="./Bloomé Skincare_files/model2.jpg" alt="Model 2">
+    <img src="./Bloomé Skincare_files/model3.jpg" alt="Model 3">
+  </section>
+
+
+  <section class="collection-intro">
+    <div class="collection-img-container">
+      <img src="./Bloomé Skincare_files/products.jpg" alt="All Products Collection" class="collection-img">
+    </div>
+
+    <div class="brand-info">
+      <h2 class="brand-title">Bloomé</h2>
+      <br>
+      <p class="tagline-text">Natural Skincare for Timeless Beauty </p>
+      <p class="tagline-text"> Crafted with pure ingredients to nourish your skin naturally <br></p>
+
+      <div class="brand-story">
+        <p> Bloomé was founded in 2020 with a mission to create safe and effective skincare. <br>
+          Inspired by nature, our products combine traditional wisdom with modern science, ensuring your skin remains
+          radiant, youthful, and nourished every day. <br>
+          Licensed by the Ministry of Health, Bloomé guarantees that each product meets the highest safety and quality
+          standards.
+          From sourcing pure ingredients to sustainable packaging, Bloomé represents a lifestyle of beauty, wellness,
+          and responsibility.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="products" id="products-section">
+    <p class="discoverpr">Discover Bloomé products for a radiant glow and elegant look
+    </p><p>
+
+    </p><div class="product-grid">
+
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p1.jpg" alt="Product 1">
+        <h3>Sun Screen</h3>
+        <p class="price">$18</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p2.jpg" alt="Product 2">
+        <h3>Daily Moisturizer</h3>
+        <p class="price">$13</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p3.jpg" alt="Product 2">
+        <h3>Eye Cream</h3>
+        <p class="price">$8</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p4.jpg" alt="Product 2">
+        <h3>Face Soap</h3>
+        <p class="price">$6</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p5.jpg" alt="Product 2">
+        <h3>Vitamin E Oil</h3>
+        <p class="price">$23</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p6.jpg" alt="Product 2">
+        <h3>Night Cream</h3>
+        <p class="price">$12</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p7.jpg" alt="Product 2">
+        <h3>Face Toner </h3>
+        <p class="price">$15</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p8.jpg" alt="Product 2">
+        <h3>Face Serum</h3>
+        <p class="price">$13</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p9.jpg" alt="Product 2">
+        <h3>Vitamin C Serum</h3>
+        <p class="price">$20</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p10.jpg" alt="Product 2">
+        <h3>Facial Cleanser</h3>
+        <p class="price">$20</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p11.jpg" alt="Product 2">
+        <h3>Lip Balm</h3>
+        <p class="price">$4</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="./Bloomé Skincare_files/p12.jpg" alt="Product 2">
+        <h3>Face Scrub</h3>
+        <p class="price">$9</p>
+        <div class="product-actions">
+          <input type="number" min="1" value="1" class="qty">
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+
+    <p> <i class="fab fa-instagram"></i>
+      <strong>Instagram:</strong> @bloome.lb
+    </p>
+
+    <p> <i class="fab fa-facebook"></i>
+      <strong>Facebook:</strong> Bloome lb
+    </p>
+
+    <p> <i class="fas fa-phone"></i>
+      <strong>Phone:</strong> +961 70 227 291
+    </p>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Bloomé – All Rights Reserved.</p>
+    <div class="socials">
+      <a href="https://instagram.com/" target="_blank">Instagram</a> | <a href="https://facebook.com/" target="_blank">Facebook</a>
+    </div>
+  </footer>
+
+
+
+</body></html>
